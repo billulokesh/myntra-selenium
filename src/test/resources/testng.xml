@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Myntra Non-Account E2E" verbose="1" parallel="false">
+  <listeners>
+    <listener class-name="example.listeners.TestArtifactListener"/>
+  </listeners>
+  <test name="Sanity Smoke Regression">
+    <groups>
+      <run>
+        <include name="sanity"/>
+        <include name="smoke"/>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <packages>
+      <package name="example.tests"/>
+      <package name="example.tests.unit"/>
+    </packages>
+  </test>
+</suite>

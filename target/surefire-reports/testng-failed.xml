@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="Failed suite [Myntra Non-Account E2E]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="example.listeners.TestArtifactListener"/>
+  </listeners>
+  <test thread-count="5" name="Sanity Smoke Regression(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="sanity"/>
+        <include name="smoke"/>
+        <include name="regression"/>
+        <include name="sanity"/>
+        <include name="smoke"/>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="example.tests.NavigationTest">
+        <methods>
+          <include name="womenDepartmentCanBeOpened"/>
+          <include name="browserBackAndForwardReturnBetweenResultsAndProduct"/>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+          <include name="primaryShoppingDepartmentsAreVisible"/>
+        </methods>
+      </class> <!-- example.tests.NavigationTest -->
+      <class name="example.tests.MyntraSearchSmokeTest">
+        <methods>
+          <include name="startBrowser"/>
+          <include name="stopBrowser"/>
+          <include name="blueShirtSearchReturnsProducts"/>
+        </methods>
+      </class> <!-- example.tests.MyntraSearchSmokeTest -->
+      <class name="example.tests.FilterAndSortTest">
+        <methods>
+          <include name="sortProductsByPriceLowToHigh"/>
+          <include name="applyMultipleFiltersAndRemoveThemIndividually"/>
+          <include name="sortProductsByPriceHighToLow"/>
+          <include name="applyBrandFilterToSearchResults"/>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+        </methods>
+      </class> <!-- example.tests.FilterAndSortTest -->
+      <class name="example.tests.MyntraSanityTest">
+        <methods>
+          <include name="startBrowser"/>
+          <include name="stopBrowser"/>
+          <include name="homePageOpensAndSearchIsAvailable"/>
+        </methods>
+      </class> <!-- example.tests.MyntraSanityTest -->
+      <class name="example.tests.CatalogSearchTest">
+        <methods>
+          <include name="unmatchedSearchShowsEmptyState"/>
+          <include name="searchAcrossProductTypesReturnsProducts" invocation-numbers="0 1 2 3 4 5 6"/>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+          <include name="partialSearchShowsProductResultsAndCardDetails"/>
+          <include name="searchResultsRemainAvailableAfterRefresh"/>
+          <include name="replacingSearchQueryShowsNewResults"/>
+        </methods>
+      </class> <!-- example.tests.CatalogSearchTest -->
+      <class name="example.tests.MyntraRegressionTest">
+        <methods>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+          <include name="categorySearchReturnsProducts" invocation-numbers="0 1 2 3"/>
+          <include name="configuredPincodeShowsDeliveryWithinOneDay"/>
+        </methods>
+      </class> <!-- example.tests.MyntraRegressionTest -->
+      <class name="example.tests.ShoppingBagTest">
+        <methods>
+          <include name="startBrowser"/>
+          <include name="stopBrowser"/>
+          <include name="bagItemRemainsAfterRefreshingCart"/>
+          <include name="addProductAndRemoveItFromBag"/>
+        </methods>
+      </class> <!-- example.tests.ShoppingBagTest -->
+      <class name="example.tests.ProductDetailsTest">
+        <methods>
+          <include name="stopBrowser"/>
+          <include name="startBrowser"/>
+          <include name="productPageShowsImagesPriceNameAndSizeOptions"/>
+        </methods>
+      </class> <!-- example.tests.ProductDetailsTest -->
+    </classes>
+  </test> <!-- Sanity Smoke Regression(failed) -->
+</suite> <!-- Failed suite [Myntra Non-Account E2E] -->

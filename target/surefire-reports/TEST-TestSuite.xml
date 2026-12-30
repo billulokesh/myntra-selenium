@@ -1,0 +1,1349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="860.448" tests="34" errors="0" skipped="1" failures="27">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\billu\Documents\Codex\2026-12-30\gi\work\myntra-selenium\target\test-classes;C:\Users\billu\Documents\Codex\2026-12-30\gi\work\myntra-selenium\target\classes;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-java\4.55.0\selenium-java-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-api\4.55.0\selenium-api-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.55.0\selenium-chrome-driver-4.55.0.jar;C:\Users\billu\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.55.0\selenium-chromium-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-json\4.55.0\selenium-json-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.55.0\selenium-manager-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.55.0\selenium-devtools-latest-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.55.0\selenium-devtools-v157-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.55.0\selenium-devtools-v158-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v159\4.55.0\selenium-devtools-v159-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.55.0\selenium-edge-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.55.0\selenium-firefox-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.55.0\selenium-ie-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.55.0\selenium-remote-driver-4.55.0.jar;C:\Users\billu\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\billu\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\billu\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\billu\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\billu\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\billu\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-http\4.55.0\selenium-http-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-os\4.55.0\selenium-os-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.55.0\selenium-safari-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-support\4.55.0\selenium-support-4.55.0.jar;C:\Users\billu\.m2\repository\org\testng\testng\7.13.0\testng-7.13.0.jar;C:\Users\billu\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\billu\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\billu\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\billu\.m2\repository\org\jcommander\jcommander\2.0\jcommander-2.0.jar;C:\Users\billu\.m2\repository\org\mockito\mockito-core\5.18.0\mockito-core-5.18.0.jar;C:\Users\billu\.m2\repository\net\bytebuddy\byte-buddy\1.17.5\byte-buddy-1.17.5.jar;C:\Users\billu\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.5\byte-buddy-agent-1.17.5.jar;C:\Users\billu\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Common Files\bin"/>
+    <property name="sun.java.command" value="C:\Users\billu\AppData\Local\Temp\surefire5378883302882253251\surefirebooter-20261230144225999_3.jar C:\Users\billu\AppData\Local\Temp\surefire5378883302882253251 2026-12-30T14-42-25_599-jvmRun1 surefire-20261230144225999_1tmp surefire_0-20261230144225999_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\billu\Documents\Codex\2026-12-30\gi\work\myntra-selenium\target\test-classes;C:\Users\billu\Documents\Codex\2026-12-30\gi\work\myntra-selenium\target\classes;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-java\4.55.0\selenium-java-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-api\4.55.0\selenium-api-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.55.0\selenium-chrome-driver-4.55.0.jar;C:\Users\billu\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.55.0\selenium-chromium-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-json\4.55.0\selenium-json-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.55.0\selenium-manager-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.55.0\selenium-devtools-latest-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.55.0\selenium-devtools-v157-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v158\4.55.0\selenium-devtools-v158-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v159\4.55.0\selenium-devtools-v159-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.55.0\selenium-edge-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.55.0\selenium-firefox-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.55.0\selenium-ie-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.55.0\selenium-remote-driver-4.55.0.jar;C:\Users\billu\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\billu\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\billu\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\billu\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\billu\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\billu\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\billu\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-http\4.55.0\selenium-http-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-os\4.55.0\selenium-os-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.55.0\selenium-safari-driver-4.55.0.jar;C:\Users\billu\.m2\repository\org\seleniumhq\selenium\selenium-support\4.55.0\selenium-support-4.55.0.jar;C:\Users\billu\.m2\repository\org\testng\testng\7.13.0\testng-7.13.0.jar;C:\Users\billu\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\billu\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\billu\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\billu\.m2\repository\org\jcommander\jcommander\2.0\jcommander-2.0.jar;C:\Users\billu\.m2\repository\org\mockito\mockito-core\5.18.0\mockito-core-5.18.0.jar;C:\Users\billu\.m2\repository\net\bytebuddy\byte-buddy\1.17.5\byte-buddy-1.17.5.jar;C:\Users\billu\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.5\byte-buddy-agent-1.17.5.jar;C:\Users\billu\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\billu"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-07-21"/>
+    <property name="java.home" value="C:\Program Files\Common Files"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\billu\Documents\Codex\2026-12-30\gi\work\myntra-selenium"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\billu\AppData\Local\Temp\surefire5378883302882253251\surefirebooter-20261230144225999_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12+7-LTS-205"/>
+    <property name="user.name" value="billu"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\billu\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\billu\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.12"/>
+    <property name="user.dir" value="C:\Users\billu\Documents\Codex\2026-12-30\gi\work\myntra-selenium"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="headless" value="true"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Common Files\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Git\cmd;C:\Users\billu\AppData\Local\Microsoft\WindowsApps;C:\Users\billu\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\billu\AppData\Local\GitHubCopilotCLI\;C:\Users\billu\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\billu\.maven\apache-maven-3.9.15\bin;C:\Users\billu\AppData\Local\Programs\Ollama;c:\Users\billu\.vscode\extensions\vscjava.vscode-java-debug-0.60.1\bundled\scripts\noConfigScripts;c:\Users\billu\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\billu\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.12+7-LTS-205"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="reportsSize42NotOfferedWhenNoMatchingOptionExists" classname="example.tests.unit.ProductPageTest" time="0.239">
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\billu\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.5\byte-buddy-agent-1.17.5.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+  </testcase>
+  <testcase name="reportsSize42OutOfStockWhenDisabledAttributeIsPresent" classname="example.tests.unit.ProductPageTest" time="0.239"/>
+  <testcase name="reportsSize42OutOfStockWhenOptionIsDisabled" classname="example.tests.unit.ProductPageTest" time="0.008"/>
+  <testcase name="reportsSize42UnavailableWhenAllMatchesAreHidden" classname="example.tests.unit.ProductPageTest" time="0.007"/>
+  <testcase name="selectsVisibleAvailableSize42" classname="example.tests.unit.ProductPageTest" time="0.01"/>
+  <testcase name="skipsHiddenDuplicateAndChoosesVisibleAvailableSize42" classname="example.tests.unit.ProductPageTest" time="0.012"/>
+  <testcase name="partialSearchShowsProductResultsAndCardDetails" classname="example.tests.CatalogSearchTest" time="26.228">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63817}, goog:processID: 6944, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63817/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 07d65d1377a0e0048bb55ebb1efb75b9" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63817}, goog:processID: 6944, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63817/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 07d65d1377a0e0048bb55ebb1efb75b9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.partialSearchShowsProductResultsAndCardDetails(CatalogSearchTest.java:43)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="replacingSearchQueryShowsNewResults" classname="example.tests.CatalogSearchTest" time="26.165">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52940}, goog:processID: 28480, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52940/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 0820bdb93604931cff4fdbecf9dae545" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52940}, goog:processID: 28480, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52940/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0820bdb93604931cff4fdbecf9dae545
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.replacingSearchQueryShowsNewResults(CatalogSearchTest.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchAcrossProductTypesReturnsProducts[men shirt](1)" classname="example.tests.CatalogSearchTest" time="25.574">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50416}, goog:processID: 23172, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50416/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 6dc0dabc629f14743152058ebdc232ec" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50416}, goog:processID: 23172, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50416/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6dc0dabc629f14743152058ebdc232ec
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchAcrossProductTypesReturnsProducts(CatalogSearchTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchAcrossProductTypesReturnsProducts[women dress](2)" classname="example.tests.CatalogSearchTest" time="26.608">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59416}, goog:processID: 16492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59416/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 70cbe2c8e602171cbc26d7e823b5bb11" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59416}, goog:processID: 16492, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59416/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 70cbe2c8e602171cbc26d7e823b5bb11
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchAcrossProductTypesReturnsProducts(CatalogSearchTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchAcrossProductTypesReturnsProducts[kids shoes](3)" classname="example.tests.CatalogSearchTest" time="25.908">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51634}, goog:processID: 20344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51634/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: f072c4003f334abfa19a91d11be03950" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51634}, goog:processID: 20344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51634/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f072c4003f334abfa19a91d11be03950
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchAcrossProductTypesReturnsProducts(CatalogSearchTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchAcrossProductTypesReturnsProducts[handbag](4)" classname="example.tests.CatalogSearchTest" time="26.354">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53090}, goog:processID: 24116, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53090/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 7001f2abfc8cb73123eddbf81dde2068" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53090}, goog:processID: 24116, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53090/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7001f2abfc8cb73123eddbf81dde2068
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchAcrossProductTypesReturnsProducts(CatalogSearchTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchAcrossProductTypesReturnsProducts[lipstick](5)" classname="example.tests.CatalogSearchTest" time="26.154">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61670}, goog:processID: 27888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61670/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: e886362f4bfae26c0f5bef41268b82cd" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61670}, goog:processID: 27888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61670/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e886362f4bfae26c0f5bef41268b82cd
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchAcrossProductTypesReturnsProducts(CatalogSearchTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchAcrossProductTypesReturnsProducts[watch](6)" classname="example.tests.CatalogSearchTest" time="25.751">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58661}, goog:processID: 10008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58661/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: e17e6bb1a1a8eccbb2f7641aedc27d67" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58661}, goog:processID: 10008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58661/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e17e6bb1a1a8eccbb2f7641aedc27d67
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchAcrossProductTypesReturnsProducts(CatalogSearchTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchAcrossProductTypesReturnsProducts[nike](7)" classname="example.tests.CatalogSearchTest" time="26.015">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53181}, goog:processID: 22772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53181/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 08f785aff2afd9c652cec754c1a1654f" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53181}, goog:processID: 22772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53181/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08f785aff2afd9c652cec754c1a1654f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchAcrossProductTypesReturnsProducts(CatalogSearchTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="searchResultsRemainAvailableAfterRefresh" classname="example.tests.CatalogSearchTest" time="27.543">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61868}, goog:processID: 26992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61868/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 60a9753a45ed30636ff6496ee9f7f091" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61868}, goog:processID: 26992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61868/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 60a9753a45ed30636ff6496ee9f7f091
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.searchResultsRemainAvailableAfterRefresh(CatalogSearchTest.java:67)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="unmatchedSearchShowsEmptyState" classname="example.tests.CatalogSearchTest" time="28.287">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61912}, goog:processID: 21820, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61912/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b5729c37475825accf2b6a324c4f5c50" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61912}, goog:processID: 21820, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61912/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b5729c37475825accf2b6a324c4f5c50
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.CatalogSearchTest.unmatchedSearchShowsEmptyState(CatalogSearchTest.java:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="applyBrandFilterToSearchResults" classname="example.tests.FilterAndSortTest" time="26.512">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59361}, goog:processID: 23068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59361/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 347046ea5c5e5e2a0ff9a76328277ca4" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59361}, goog:processID: 23068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59361/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 347046ea5c5e5e2a0ff9a76328277ca4
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.FilterAndSortTest.applyBrandFilterToSearchResults(FilterAndSortTest.java:15)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="applyMultipleFiltersAndRemoveThemIndividually" classname="example.tests.FilterAndSortTest" time="25.892">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51051}, goog:processID: 13132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51051/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 66a2a588a00fdc8dc7e22b6fa2cd9fe3" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51051}, goog:processID: 13132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51051/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 66a2a588a00fdc8dc7e22b6fa2cd9fe3
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.FilterAndSortTest.applyMultipleFiltersAndRemoveThemIndividually(FilterAndSortTest.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="sortProductsByPriceHighToLow" classname="example.tests.FilterAndSortTest" time="26.325">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59640}, goog:processID: 27828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59640/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: f8b0deeceb1aebc214264a14470d67c8" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59640}, goog:processID: 27828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59640/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f8b0deeceb1aebc214264a14470d67c8
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.FilterAndSortTest.sortProductsByPriceHighToLow(FilterAndSortTest.java:67)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="sortProductsByPriceLowToHigh" classname="example.tests.FilterAndSortTest" time="26.071">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57830}, goog:processID: 11604, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57830/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 39f05cc17a3ea5f202c550809298a249" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57830}, goog:processID: 11604, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57830/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 39f05cc17a3ea5f202c550809298a249
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.FilterAndSortTest.sortProductsByPriceLowToHigh(FilterAndSortTest.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="categorySearchReturnsProducts[men, men shirt](1)" classname="example.tests.MyntraRegressionTest" time="28.828">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64117}, goog:processID: 27656, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64117/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: e7295c4e01ab14f96f747e90270a75e0" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64117}, goog:processID: 27656, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64117/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e7295c4e01ab14f96f747e90270a75e0
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.MyntraRegressionTest.categorySearchReturnsProducts(MyntraRegressionTest.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="categorySearchReturnsProducts[boys, boys shirt](2)" classname="example.tests.MyntraRegressionTest" time="27.023">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56020}, goog:processID: 24980, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56020/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 8db6290770819b1f098010da8028504e" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56020}, goog:processID: 24980, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56020/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8db6290770819b1f098010da8028504e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.MyntraRegressionTest.categorySearchReturnsProducts(MyntraRegressionTest.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="categorySearchReturnsProducts[girls, girls dress](3)" classname="example.tests.MyntraRegressionTest" time="27.854">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60308}, goog:processID: 24332, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60308/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 05563d43b8b168abece7278330894cd6" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60308}, goog:processID: 24332, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60308/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05563d43b8b168abece7278330894cd6
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.MyntraRegressionTest.categorySearchReturnsProducts(MyntraRegressionTest.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="categorySearchReturnsProducts[women/ladies, women kurti](4)" classname="example.tests.MyntraRegressionTest" time="25.977">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60501}, goog:processID: 3288, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60501/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 299e75fc87eb05e0e3dca7a062417379" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60501}, goog:processID: 3288, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60501/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 299e75fc87eb05e0e3dca7a062417379
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.MyntraRegressionTest.categorySearchReturnsProducts(MyntraRegressionTest.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="configuredPincodeShowsDeliveryWithinOneDay" classname="example.tests.MyntraRegressionTest" time="0.0">
+    <skipped message="Set -Dmyntra.pincode to a six-digit pincode to run delivery verification"/>
+  </testcase>
+  <testcase name="homePageOpensAndSearchIsAvailable" classname="example.tests.MyntraSanityTest" time="26.795">
+    <failure message="Expected condition failed: waiting for visibility of element found by By.cssSelector: input.desktop-searchBar, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53967}, goog:processID: 7476, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53967/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 10aa4a4650311e4885c11188463a2787" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element found by By.cssSelector: input.desktop-searchBar, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53967}, goog:processID: 7476, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53967/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 10aa4a4650311e4885c11188463a2787
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.visible(BasePage.java:26)
+	at example.pages.HomePage.isSearchAvailable(HomePage.java:25)
+	at example.tests.MyntraSanityTest.homePageOpensAndSearchIsAvailable(MyntraSanityTest.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="blueShirtSearchReturnsProducts" classname="example.tests.MyntraSearchSmokeTest" time="25.812">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63538}, goog:processID: 24452, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63538/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 440909bfd65c18f088e83908203971de" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63538}, goog:processID: 24452, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63538/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 440909bfd65c18f088e83908203971de
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.MyntraSearchSmokeTest.blueShirtSearchReturnsProducts(MyntraSearchSmokeTest.java:13)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="browserBackAndForwardReturnBetweenResultsAndProduct" classname="example.tests.NavigationTest" time="25.801">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57133}, goog:processID: 26832, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57133/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 121fa33fda10b68120d0b1dbb5860f81" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57133}, goog:processID: 26832, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57133/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 121fa33fda10b68120d0b1dbb5860f81
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.NavigationTest.browserBackAndForwardReturnBetweenResultsAndProduct(NavigationTest.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="primaryShoppingDepartmentsAreVisible" classname="example.tests.NavigationTest" time="25.466">
+    <failure message="Expected condition failed: waiting for visibility of element found by By.cssSelector: input.desktop-searchBar, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49932}, goog:processID: 10520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49932/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 0e2f316dd4171d1f52647ac1a22628d8" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element found by By.cssSelector: input.desktop-searchBar, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49932}, goog:processID: 10520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49932/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0e2f316dd4171d1f52647ac1a22628d8
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.visible(BasePage.java:26)
+	at example.pages.HomePage.isSearchAvailable(HomePage.java:25)
+	at example.tests.NavigationTest.primaryShoppingDepartmentsAreVisible(NavigationTest.java:14)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="womenDepartmentCanBeOpened" classname="example.tests.NavigationTest" time="25.528">
+    <failure message="Expected condition failed: waiting for example.pages.HomePage$$Lambda/0x000001f68143b478@461c3709&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63558}, goog:processID: 7072, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63558/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 2bd6994c070ff70f517d14719cc760c5" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for example.pages.HomePage$$Lambda/0x000001f68143b478@461c3709
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63558}, goog:processID: 7072, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63558/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2bd6994c070ff70f517d14719cc760c5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.HomePage.openMainCategory(HomePage.java:37)
+	at example.tests.NavigationTest.womenDepartmentCanBeOpened(NavigationTest.java:24)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="productPageShowsImagesPriceNameAndSizeOptions" classname="example.tests.ProductDetailsTest" time="25.717">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55374}, goog:processID: 6844, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55374/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 02a9a88138970dee6f6f97919acf7890" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55374}, goog:processID: 6844, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55374/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 02a9a88138970dee6f6f97919acf7890
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.ProductDetailsTest.productPageShowsImagesPriceNameAndSizeOptions(ProductDetailsTest.java:13)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="addProductAndRemoveItFromBag" classname="example.tests.ShoppingBagTest" time="25.574">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50813}, goog:processID: 21824, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50813/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 590824305b32d219c2cea2302ab6a175" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50813}, goog:processID: 21824, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50813/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 590824305b32d219c2cea2302ab6a175
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.ShoppingBagTest.addProductAndRemoveItFromBag(ShoppingBagTest.java:14)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="bagItemRemainsAfterRefreshingCart" classname="example.tests.ShoppingBagTest" time="25.856">
+    <failure message="Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input.desktop-searchBar&quot;}.&#10;(tried for 25 seconds with 500 milliseconds interval)&#10;Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61140}, goog:processID: 25496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61140/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 4ba209c9ed6cf7d573db9f79ea2b612e" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element found by By.cssSelector: input.desktop-searchBar to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input.desktop-searchBar"}.
+(tried for 25 seconds with 500 milliseconds interval)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\billu\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61140}, goog:processID: 25496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61140/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4ba209c9ed6cf7d573db9f79ea2b612e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at example.pages.BasePage.clickable(BasePage.java:22)
+	at example.pages.HomePage.search(HomePage.java:51)
+	at example.tests.ShoppingBagTest.bagItemRemainsAfterRefreshingCart(ShoppingBagTest.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+</testsuite>

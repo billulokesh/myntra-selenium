@@ -1,0 +1,6 @@
+example\pages\ProductPage.class
+example\pages\SearchResultsPage.class
+example\config\TestConfig.class
+example\pages\HomePage.class
+example\pages\BasePage.class
+example\pages\CartPage.class

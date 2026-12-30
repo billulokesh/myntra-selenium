@@ -1,0 +1,12 @@
+example\tests\BaseUiTest.class
+example\tests\MyntraSearchSmokeTest.class
+example\tests\MyntraRegressionTest.class
+example\listeners\TestArtifactListener.class
+example\tests\MyntraSanityTest.class
+example\tests\unit\ProductPageTest.class
+example\tests\ShoppingBagTest.class
+example\tests\FilterAndSortTest.class
+example\tests\CatalogSearchTest.class
+example\tests\ProductDetailsTest.class
+example\tests\NavigationTest.class
+example\utils\DriverFactory.class

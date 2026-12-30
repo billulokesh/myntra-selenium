@@ -83,7 +83,7 @@ public class ProductPageTest {
         } catch (IllegalStateException expected) {
             return expected;
         }
-        Assert.fail("Expected size selection to report an unavailable or out-of-stock size");
+        Assert.fail("Expected size selection to report an unavailable or out-of-stock sizes");
         return null;
     }
 
